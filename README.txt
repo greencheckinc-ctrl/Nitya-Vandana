@@ -15,7 +15,7 @@ Update kevi rite:
 
 PWA (phone ma "Install / Add to Home screen"):
 sw.js                 -> service worker (offline chale; book.pdf hamesha taja)
-manifest.webmanifest  -> app nu naam, icon, rang
+manifest.json  -> app nu naam, icon, rang
 icons: ab badha icon files sidha root ma chhe
 Dhyan: PWA/service worker fakt https (GitHub Pages) par chale.
 Jo index.html ma moto ferfar karo to sw.js ma VERSION (nv-v1 -> nv-v2) vadharjo.
