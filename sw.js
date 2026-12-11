@@ -2,8 +2,8 @@
    - App shell (index.html, manifest, icons) offline chale
    - book.pdf ane book-index.json KYAREY cache nathi thata (hamesha GitHub thi taja) -
      app potey navi PDF ne IndexedDB ma sachve chhe
-   - App shell ma ferfar karo to VERSION vadharo (nv-v4, nv-v5 ...) */
-const VERSION = 'nv-v4';
+   - App shell ma ferfar karo to VERSION vadharo (nv-v5, nv-v6 ...) */
+const VERSION = 'nv-v5';
 const SHELL = [
   './', './index.html', './pdf.min.js', './pdf.worker.min.js', './page-flip.js', './pages.js', './manifest.json',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png',
