@@ -47,28 +47,28 @@
   ],
   "screenshots": [
     {
-      "src": "screenshots/wide-1.png",
+      "src": "screenshot-wide-1.png",
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide",
       "label": "અનુક્રમણિકા"
     },
     {
-      "src": "screenshots/wide-2.png",
+      "src": "screenshot-wide-2.png",
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide",
       "label": "આરતી પાના"
     },
     {
-      "src": "screenshots/narrow-1.png",
+      "src": "screenshot-narrow-1.png",
       "sizes": "720x1280",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "અનુક્રમણિકા"
     },
     {
-      "src": "screenshots/narrow-2.png",
+      "src": "screenshot-narrow-2.png",
       "sizes": "720x1280",
       "type": "image/png",
       "form_factor": "narrow",
